@@ -525,4 +525,4 @@ def test_example(page: Page) -> None:
     page.wait_for_timeout(2000)
     page.get_by_text("AdminadminAAdminadmin").click()
     page.wait_for_timeout(2000)
-    page.get_by_role("button", name="Logout").click()
+    page.get_by_role("button", name="Logout").click()       
