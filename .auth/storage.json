@@ -1,0 +1,14 @@
+{
+  "cookies": [],
+  "origins": [
+    {
+      "origin": "https://test-menumitra-stats-v2.netlify.app",
+      "localStorage": [
+        {
+          "name": "notifications",
+          "value": "[]"
+        }
+      ]
+    }
+  ]
+}
